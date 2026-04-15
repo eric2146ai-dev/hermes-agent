@@ -63,6 +63,8 @@ export interface Translations {
       skills: string;
       config: string;
       keys: string;
+      agents: string;
+      chat: string;
     };
   };
 

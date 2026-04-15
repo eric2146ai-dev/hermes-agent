@@ -61,6 +61,8 @@ export const zh: Translations = {
       skills: "技能",
       config: "配置",
       keys: "密钥",
+      agents: "代理",
+      chat: "聊天",
     },
   },
 

@@ -61,6 +61,8 @@ export const en: Translations = {
       skills: "Skills",
       config: "Config",
       keys: "Keys",
+      agents: "Agents",
+      chat: "Chat",
     },
   },
 
